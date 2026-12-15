@@ -33,3 +33,10 @@ The build generates the localized site, support portal, factual legal informatio
 ### Taking FREQUENCY offline
 
 Open Settings in FREQUENCY to download the studio for offline use. Settings and the preflight panel report missing files. Reopen Settings and use the download action to repair just those files. Keep an exported project backup before clearing browser storage. When a new build is waiting, close all studio tabs and reopen to switch after your session. Browsers that offer app installation show the install action in Settings.
+
+
+---
+
+## Copyright
+
+Copyright © 2026 Flavio Giorgio Guarini. All rights reserved for original contents by Flavio Giorgio Guarini, except as expressly stated in [LICENSE](LICENSE) and [COPYRIGHT.md](COPYRIGHT.md) for the MIT-licensed FREQUENCY software, the separately licensed bundled MP3 encoder, the VISIONOIR logo by Maria Bellini, third-party materials and user rights in their own music. No copying, distribution, modification or commercial use of proprietary contents without prior written authorization.
