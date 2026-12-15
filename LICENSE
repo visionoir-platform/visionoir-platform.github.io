@@ -1,7 +1,16 @@
 VISIONOIR · Licence map
 
-The original FREQUENCY workstation software, including its interface, synthesizers, effects and Chromatic Engine code in frequency/, is licensed under the MIT License in frequency/LICENSE. The exact MIT notice must accompany copies of covered software.
+Copyright © 2026 Flavio Giorgio Guarini. All rights reserved.
 
-The bundled MP3 encoder in frequency/audio/vendor/ is separately licensed. See its NOTICE.md and the accompanying terms. Third-party software and fonts retain their upstream terms.
+Except as expressly stated below, the original contents of this repository created by Flavio Giorgio Guarini, including original source code, documentation, text, design, recordings, artwork and other original materials, are proprietary. No copying, reproduction, distribution, modification, publication, sublicensing, sale or commercial use is permitted without the prior written authorization of Flavio Giorgio Guarini.
 
-The VISIONOIR identity, logo, recordings, artwork and personal portrait have separate notices. See ASSET_LICENSES.md and COPYRIGHT.md. The software licence confers no general licence to the rest of this repository. Applicable statutory rights remain unaffected.
+Exceptions and separate notices:
+
+- The original FREQUENCY workstation software, including its interface, synthesizers, effects and Chromatic Engine code in frequency/, is licensed under the MIT License in frequency/LICENSE. The exact MIT notice must accompany copies of covered software.
+- The bundled MP3 encoder in frequency/audio/vendor/ is separately licensed. See its NOTICE.md and the accompanying terms.
+- Third-party software, fonts and other third-party materials retain their upstream terms and belong to their respective rights holders. See THIRD_PARTY_NOTICES.md and ASSET_LICENSES.md.
+- The VISIONOIR logo is © 2025 Maria Bellini and is licensed to Flavio Giorgio Guarini under the terms recorded in COPYRIGHT.md; it is not covered by the proprietary notice above.
+- Rights granted to users in their own music and content under USER_CONTENT_POLICY.md and related notices remain unaffected.
+- The VISIONOIR identity, recordings, artwork and personal portrait have separate notices. See ASSET_LICENSES.md and COPYRIGHT.md.
+
+Viewing this repository for personal evaluation does not grant any additional right. Applicable statutory rights remain unaffected.
